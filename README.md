@@ -1,4 +1,4 @@
-# funcapp
+# edukwiz
 
 A new Flutter project.
 
