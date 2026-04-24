@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "619442448826",
+    "project_id": "edukwizapp-42de1",
+    "storage_bucket": "edukwizapp-42de1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619442448826:android:86faa09a88629c4c2c9583",
+        "android_client_info": {
+          "package_name": "com.example.funcapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPsbLyQ4CJKNIsI2P_aIIaj7bSU_u71NI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619442448826:android:162e3f6bb12a7e212c9583",
+        "android_client_info": {
+          "package_name": "edukwiz.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPsbLyQ4CJKNIsI2P_aIIaj7bSU_u71NI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619442448826:android:00695e3a06b7e3342c9583",
+        "android_client_info": {
+          "package_name": "edukwizapp.company"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPsbLyQ4CJKNIsI2P_aIIaj7bSU_u71NI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
